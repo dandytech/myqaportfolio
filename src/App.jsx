@@ -23,14 +23,14 @@ export default function App() {
         <a className="nl" href="#about">
           About
         </a>
-        <a
-          className="cv"
-          href={`${import.meta.env.BASE_URL}Daniel-Nwankwo-CV.pdf`}
-          target="_blank"
-          rel="noopener"
-        >
-          View CV
-        </a>
+      <a
+  className="cv"
+  href={`${import.meta.env.BASE_URL}Daniel_Amaechi_Nwankwo_QA_CV.pdf`}
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  View CV
+</a>
         <a
           className="pill"
           href="mailto:dannkwo@gmail.com?subject=Project%20enquiry"
